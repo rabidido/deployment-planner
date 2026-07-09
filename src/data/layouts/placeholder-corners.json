@@ -1,0 +1,22 @@
+{
+  "id": "placeholder-corners",
+  "name": "Placeholder — Corners",
+  "board": { "w": 60, "h": 44 },
+  "deploymentZones": [
+    { "player": 1, "points": [[0, 0], [18, 0], [18, 18], [0, 18]] },
+    { "player": 2, "points": [[42, 26], [60, 26], [60, 44], [42, 44]] }
+  ],
+  "objectives": [
+    { "x": 30, "y": 22, "type": "central" },
+    { "x": 9, "y": 9, "type": "home", "player": 1 },
+    { "x": 51, "y": 35, "type": "home", "player": 2 },
+    { "x": 46, "y": 12, "type": "expansion" },
+    { "x": 14, "y": 32, "type": "expansion" }
+  ],
+  "terrain": [
+    { "x": 25, "y": 12, "w": 10, "h": 5, "rot": 0, "obscuring": true },
+    { "x": 25, "y": 27, "w": 10, "h": 5, "rot": 0, "obscuring": true },
+    { "x": 12, "y": 22, "w": 8, "h": 5, "rot": 30, "obscuring": true },
+    { "x": 40, "y": 17, "w": 8, "h": 5, "rot": 30, "obscuring": true }
+  ]
+}

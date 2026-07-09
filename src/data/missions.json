@@ -1,0 +1,23 @@
+{
+  "_note": "Disposition matchup -> mission name -> layout ids. Placeholder structure using the app's own bundled layouts. The Event Companion defines 45 layouts; users encode real measurements via the layout editor. NEEDS DATA for authoritative matchup->layout mapping.",
+  "dispositions": ["Take and Hold", "Disruption"],
+  "matchups": [
+    {
+      "id": "th-vs-th",
+      "players": ["Take and Hold", "Take and Hold"],
+      "missions": [
+        { "name": "Placeholder Mission A", "layouts": ["placeholder-symmetric"] }
+      ]
+    },
+    {
+      "id": "th-vs-disruption",
+      "players": ["Take and Hold", "Disruption"],
+      "missions": [
+        {
+          "name": "Placeholder Mission B",
+          "layouts": ["placeholder-diagonal", "placeholder-corners"]
+        }
+      ]
+    }
+  ]
+}

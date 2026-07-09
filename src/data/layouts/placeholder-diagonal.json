@@ -1,0 +1,23 @@
+{
+  "id": "placeholder-diagonal",
+  "name": "Placeholder — Diagonal",
+  "board": { "w": 60, "h": 44 },
+  "deploymentZones": [
+    { "player": 1, "points": [[0, 0], [26, 0], [0, 26]] },
+    { "player": 2, "points": [[60, 44], [34, 44], [60, 18]] }
+  ],
+  "objectives": [
+    { "x": 30, "y": 22, "type": "central" },
+    { "x": 9, "y": 9, "type": "home", "player": 1 },
+    { "x": 51, "y": 35, "type": "home", "player": 2 },
+    { "x": 44, "y": 12, "type": "expansion" },
+    { "x": 16, "y": 32, "type": "expansion" }
+  ],
+  "terrain": [
+    { "x": 25, "y": 19, "w": 10, "h": 6, "rot": 45, "obscuring": true },
+    { "x": 10, "y": 20, "w": 9, "h": 5, "rot": 0, "obscuring": true },
+    { "x": 41, "y": 19, "w": 9, "h": 5, "rot": 0, "obscuring": true },
+    { "x": 30, "y": 5, "w": 8, "h": 5, "rot": 0, "obscuring": false },
+    { "x": 22, "y": 34, "w": 8, "h": 5, "rot": 0, "obscuring": false }
+  ]
+}

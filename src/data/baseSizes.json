@@ -1,0 +1,56 @@
+{
+  "_note": "Base-size lookup, sizes in millimetres. Resolution chain: faction map -> keyword heuristic -> user override. Encodes only widely-known GW base dimensions as data; no rules text or datasheet stats.",
+  "commonBases": {
+    "circle:25": { "kind": "circle", "d": 25 },
+    "circle:28": { "kind": "circle", "d": 28 },
+    "circle:32": { "kind": "circle", "d": 32 },
+    "circle:40": { "kind": "circle", "d": 40 },
+    "circle:50": { "kind": "circle", "d": 50 },
+    "circle:60": { "kind": "circle", "d": 60 },
+    "circle:80": { "kind": "circle", "d": 80 },
+    "circle:100": { "kind": "circle", "d": 100 },
+    "circle:120": { "kind": "circle", "d": 120 },
+    "circle:130": { "kind": "circle", "d": 130 },
+    "circle:160": { "kind": "circle", "d": 160 },
+    "oval:60x35.5": { "kind": "oval", "l": 60, "w": 35.5 },
+    "oval:75x42": { "kind": "oval", "l": 75, "w": 42 },
+    "oval:90x52": { "kind": "oval", "l": 90, "w": 52 },
+    "oval:105x70": { "kind": "oval", "l": 105, "w": 70 },
+    "oval:120x92": { "kind": "oval", "l": 120, "w": 92 },
+    "oval:170x105": { "kind": "oval", "l": 170, "w": 105 },
+    "rect:100x60": { "kind": "rect", "l": 100, "w": 60 },
+    "rect:120x92": { "kind": "rect", "l": 120, "w": 92 }
+  },
+  "heuristics": {
+    "_note": "Keyword fallbacks when a unit is unknown. First matching keyword wins; vehicles/monsters intentionally resolve to a prompt via null.",
+    "keywords": [
+      { "match": ["robot", "kastelan"], "base": "circle:60" },
+      { "match": ["kataphron", "breacher", "destroyer"], "base": "circle:50" },
+      { "match": ["dragoon", "ballistari", "ironstrider"], "base": null },
+      { "match": ["dunecrawler", "onager", "skorpius", "dunerider", "disintegrator", "monolith", "knight", "crawler", "tank", "transport", "walker"], "base": null }
+    ],
+    "defaultInfantry": "circle:32"
+  },
+  "factions": {
+    "adeptus-mechanicus": {
+      "skitarii-vanguard": "circle:25",
+      "skitarii-rangers": "circle:25",
+      "skitarii-marshal": "circle:32",
+      "tech-priest-dominus": "circle:40",
+      "tech-priest-manipulus": "circle:40",
+      "tech-priest-enginseer": "circle:32",
+      "cybernetica-datasmith": "circle:40",
+      "sicarian-infiltrators": "circle:40",
+      "sicarian-ruststalkers": "circle:40",
+      "fulgurite-electro-priests": "circle:32",
+      "corpuscarii-electro-priests": "circle:32",
+      "kataphron-breachers": "circle:50",
+      "kataphron-destroyers": "circle:50",
+      "kastelan-robots": "circle:60",
+      "serberys-raiders": "oval:75x42",
+      "serberys-sulphurhounds": "oval:75x42",
+      "pteraxii-skystalkers": "circle:40",
+      "pteraxii-sterylizors": "circle:40"
+    }
+  }
+}

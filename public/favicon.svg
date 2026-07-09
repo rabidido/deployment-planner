@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Deployment Planner">
+  <rect width="64" height="64" rx="14" fill="#2f6f5e" />
+  <!-- battlefield outline -->
+  <rect x="14" y="12" width="36" height="40" rx="3" fill="none" stroke="#f7f8f7" stroke-width="3" />
+  <!-- centre line -->
+  <line x1="14" y1="32" x2="50" y2="32" stroke="#f7f8f7" stroke-width="2" stroke-dasharray="3 3" opacity="0.7" />
+  <!-- objective markers -->
+  <circle cx="32" cy="32" r="3.2" fill="#f2b134" />
+  <circle cx="23" cy="21" r="2.4" fill="#f7f8f7" />
+  <circle cx="41" cy="43" r="2.4" fill="#f7f8f7" />
+</svg>
