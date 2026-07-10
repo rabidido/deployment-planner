@@ -6,3 +6,5 @@ dist-ssr
 coverage
 dev-dist
 .vite
+
+*.tsbuildinfo

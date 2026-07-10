@@ -6,11 +6,12 @@ import { LayoutPicker } from './components/LayoutPicker';
 import { LayoutEditor } from './components/LayoutEditor';
 import { MoreSheet } from './components/MoreSheet';
 import { SoonSheet } from './components/SoonSheet';
+import { UnitsSheet } from './components/UnitsSheet';
 import { useBoardStore } from './state/boardStore';
 import { useLibraryStore } from './state/libraryStore';
 import type { Tool } from './state/boardStore';
 
-type SheetName = 'none' | 'layout' | 'editor' | 'more' | 'soon';
+type SheetName = 'none' | 'layout' | 'editor' | 'more' | 'soon' | 'units';
 
 export default function App() {
   const [sheet, setSheet] = useState<SheetName>('none');
@@ -34,6 +35,8 @@ export default function App() {
         setSheet('more');
         break;
       case 'units':
+        setSheet('units');
+        break;
       case 'measure':
       case 'los':
         setSoonWhich(tool);
@@ -48,6 +51,9 @@ export default function App() {
       <Board />
       <Toolbar onSelect={onToolSelect} />
 
+      {sheet === 'units' && (
+        <UnitsSheet onClose={() => setSheet('none')} />
+      )}
       {sheet === 'layout' && (
         <LayoutPicker onClose={() => setSheet('none')} />
       )}

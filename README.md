@@ -17,8 +17,8 @@ backend, no accounts.
 |---|---|---|
 | 0 | Scaffold: Vite + React + TS + PWA + Konva, CI, offline shell | ✅ Done |
 | 1 | Board render, pan/pinch/zoom-to-fit, layout picker, layout editor | ✅ Done |
-| 2 | Units & placement (staging tray, drag-to-deploy, validation) | ⏳ Next |
-| 3 | Import (paste + BSData catalog browser) | ⏳ Planned |
+| 2 | Units & placement (staging tray, deploy, drag + loupe, validation, undo) | ✅ Done |
+| 3 | Import (paste + BSData catalog browser) | ⏳ Next |
 | 4 | LOS & distance tools | ⏳ Planned (geometry core already tested) |
 | 5 | Persist, share links, polish | ⏳ Planned |
 
